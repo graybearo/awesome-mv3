@@ -38,6 +38,7 @@ the canonical answer for an MV3 task.
 
 - [@crxjs/vite-plugin](https://github.com/crxjs/chrome-extension-tools) - Vite plugin that uses the manifest as the source of truth and provides HMR for popup, options, and content scripts.
 - [Parcel](https://parceljs.org) - Bundler with built-in support for browser extensions.
+- [vite-mv3-sw-compile-persist](https://github.com/GameGC/vite-mv3-sw-compile-persist) - Persists MV3 service worker state and long timers across restarts at build time.
 - [webpack-ext-reloader-next](https://github.com/graybearo/webpack-ext-reloader-next) - Webpack 5 plugin for MV3 extension live reload.
 
 ## Type definitions
